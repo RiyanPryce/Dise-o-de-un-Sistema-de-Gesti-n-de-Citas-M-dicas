@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>1252</CODE-PAGE>
+	<version>110.0.1</version>
+	<lang>C++</lang>
+	<BuildNo>202408271326</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 8337a016-efbe-44e5-83a4-41ed6decd0b3</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">package_35</_name>
+			<_displayName type="a">{\rtf1\ansi\ansicpg1252\deff0\deflang3082{\fonttbl{\f0\fnil\fcharset0 MS Shell Dlg;}}%0D
+\viewkind4\uc1\pard\f0\fs16 L\'f3gica de Servidor (PHP)\par%0D
+}%0D
+</_displayName>
+			<_modifiedTimeWeak type="a">7.18.2021::5:8:7</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\Paciente.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Paciente</_hsubsystem>
+					<_hname type="a">Diagrama Pacientes</_hname>
+					<_hid type="a">GUID ebf12c04-719c-4ee3-8c12-e0a2a1739ad6</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:8:7</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:8:7</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:7:53</strongCGTime>
+			<_defaultComposite type="s">GUID 9b844aaf-d8ad-4037-9797-72377cf2202b</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">12.31.1969::19:0:0</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 9b844aaf-d8ad-4037-9797-72377cf2202b</value>
+				<value>GUID a1e079ef-9fba-43e2-a968-53dbd23af1ad</value>
+				<value>GUID da67fa29-a1b0-4621-90eb-80f65c717bf9</value>
+				<value>GUID 331c0cd3-1034-4b59-a849-499d4fd82d0c</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID 9b844aaf-d8ad-4037-9797-72377cf2202b</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.31.1969::19:0:0</_modifiedTime>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+		</IClass>
+		<IClass type="e">
+			<_id type="a">GUID a1e079ef-9fba-43e2-a968-53dbd23af1ad</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">Registrar_Cliente_php</_name>
+			<_displayName type="a">Registrar_Cliente.php</_displayName>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\Documents\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\DesignProfile\DesignModel.sbsx</_hfilename>
+							<_hsubsystem type="a">DesignModel</_hsubsystem>
+							<_hname type="a">ServerPage</_hname>
+							<_hid type="a">GUID ecc20ed6-06d5-4707-987f-4036f890fd8c</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">7.18.2021::5:7:53</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\Paciente.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Paciente</_hsubsystem>
+					<_hname type="a">Diagrama Pacientes</_hname>
+					<_hid type="a">GUID ebf12c04-719c-4ee3-8c12-e0a2a1739ad6</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:7:53</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:7:53</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:7:53</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID cc6a929d-2c3c-4626-ba31-3b35ac3f8a40</value>
+			</AggregatesList>
+		</IClass>
+		<IAssociationEnd type="e">
+			<_id type="a">GUID cc6a929d-2c3c-4626-ba31-3b35ac3f8a40</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">itsClass_7</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:7:11</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:7:11</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\Paciente.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Paciente</_hsubsystem>
+					<_hname type="a">class_7</_hname>
+					<_hid type="a">GUID c4be33f7-e951-4307-b2cb-e895f8d6d9b7</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_linkType type="a">Assoc</_linkType>
+			<_navigability type="a">Navigable</_navigability>
+		</IAssociationEnd>
+		<IClass type="e">
+			<_id type="a">GUID da67fa29-a1b0-4621-90eb-80f65c717bf9</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">Mantener_Cliente_php</_name>
+			<_displayName type="a">Mantener_Cliente.php</_displayName>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\Documents\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\DesignProfile\DesignModel.sbsx</_hfilename>
+							<_hsubsystem type="a">DesignModel</_hsubsystem>
+							<_hname type="a">ServerPage</_hname>
+							<_hid type="a">GUID ecc20ed6-06d5-4707-987f-4036f890fd8c</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">7.18.2021::5:7:53</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\Paciente.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Paciente</_hsubsystem>
+					<_hname type="a">Diagrama Pacientes</_hname>
+					<_hid type="a">GUID ebf12c04-719c-4ee3-8c12-e0a2a1739ad6</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:7:53</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:7:53</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:7:53</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 8f021a2a-c0ef-47ee-9ad0-609296647804</value>
+			</AggregatesList>
+		</IClass>
+		<IAssociationEnd type="e">
+			<_id type="a">GUID 8f021a2a-c0ef-47ee-9ad0-609296647804</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">itsClass_7</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:7:24</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:7:24</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\Paciente.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Paciente</_hsubsystem>
+					<_hname type="a">class_7</_hname>
+					<_hid type="a">GUID c4be33f7-e951-4307-b2cb-e895f8d6d9b7</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_linkType type="a">Assoc</_linkType>
+			<_navigability type="a">Navigable</_navigability>
+		</IAssociationEnd>
+		<IClass type="e">
+			<_id type="a">GUID 331c0cd3-1034-4b59-a849-499d4fd82d0c</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">Buscar_cliente_php</_name>
+			<_displayName type="a">Buscar_cliente.php</_displayName>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\Documents\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\DesignProfile\DesignModel.sbsx</_hfilename>
+							<_hsubsystem type="a">DesignModel</_hsubsystem>
+							<_hname type="a">ServerPage</_hname>
+							<_hid type="a">GUID ecc20ed6-06d5-4707-987f-4036f890fd8c</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">7.18.2021::5:7:53</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\Paciente.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Paciente</_hsubsystem>
+					<_hname type="a">Diagrama Pacientes</_hname>
+					<_hid type="a">GUID ebf12c04-719c-4ee3-8c12-e0a2a1739ad6</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:7:53</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:7:53</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:7:53</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 5ef5bd73-5a08-4526-a407-d36a549200fa</value>
+			</AggregatesList>
+		</IClass>
+		<IAssociationEnd type="e">
+			<_id type="a">GUID 5ef5bd73-5a08-4526-a407-d36a549200fa</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">itsClass_7</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:7:19</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:7:19</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\Paciente.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Paciente</_hsubsystem>
+					<_hname type="a">class_7</_hname>
+					<_hid type="a">GUID c4be33f7-e951-4307-b2cb-e895f8d6d9b7</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_linkType type="a">Assoc</_linkType>
+			<_navigability type="a">Navigable</_navigability>
+		</IAssociationEnd>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

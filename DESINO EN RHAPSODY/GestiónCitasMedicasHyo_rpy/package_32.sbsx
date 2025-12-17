@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>1252</CODE-PAGE>
+	<version>110.0.1</version>
+	<lang>C++</lang>
+	<BuildNo>202408271326</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID d039f851-118c-4610-8574-9750acb82cd2</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">package_32</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:5:46</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hname type="a">Diagrama Cita</_hname>
+					<_hid type="a">GUID f556e3b1-b1a8-4fd7-aa50-c8f4ec1de8cd</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:5:46</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:5:46</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:5:46</strongCGTime>
+			<_defaultComposite type="s">GUID fec9bb60-1618-4775-9c91-0660b5be5a46</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">12.31.1969::19:0:0</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID fec9bb60-1618-4775-9c91-0660b5be5a46</value>
+				<value>GUID 4d5c7ec4-5bee-4c72-9901-13123cb0a92e</value>
+				<value>GUID fe15df06-58df-43f3-b949-e867afa34a76</value>
+				<value>GUID 1c62cea4-ca4a-4be7-87f2-58e6e6c64519</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID fec9bb60-1618-4775-9c91-0660b5be5a46</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.31.1969::19:0:0</_modifiedTime>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+		</IClass>
+		<IClass type="e">
+			<_id type="a">GUID 4d5c7ec4-5bee-4c72-9901-13123cb0a92e</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">FormRegistrarCita</_name>
+			<_displayName type="a">FormRegistrarCita</_displayName>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\Documents\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\DesignProfile\DesignModel.sbsx</_hfilename>
+							<_hsubsystem type="a">DesignModel</_hsubsystem>
+							<_hname type="a">HTMLForm</_hname>
+							<_hid type="a">GUID 6a60ba25-1739-4b6c-834b-c4c45faa7d27</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">7.18.2021::5:5:46</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hname type="a">Diagrama Cita</_hname>
+					<_hid type="a">GUID f556e3b1-b1a8-4fd7-aa50-c8f4ec1de8cd</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:5:46</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:5:46</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:5:46</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 6ec85bbc-0ebf-461c-a94f-f400186ed833</value>
+			</AggregatesList>
+		</IClass>
+		<IAssociationEnd type="e">
+			<_id type="a">GUID 6ec85bbc-0ebf-461c-a94f-f400186ed833</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">itsClass_8</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:5:27</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:5:27</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hname type="a">class_8</_hname>
+					<_hid type="a">GUID 39da30d4-d7e9-437f-bd80-06fa9286648d</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hclass type="a">class_8</_hclass>
+					<_hname type="a">itsFormRegistrarCita</_hname>
+					<_hid type="a">GUID d885ed96-b7a3-4f23-a515-5d506a06f697</_hid>
+				</IHandle>
+			</_inverse>
+			<_linkType type="a">Assoc</_linkType>
+			<_navigability type="a">Navigable</_navigability>
+		</IAssociationEnd>
+		<IClass type="e">
+			<_id type="a">GUID fe15df06-58df-43f3-b949-e867afa34a76</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">FormConsultarDisponibilidad</_name>
+			<_displayName type="a">FormConsultarDisponibilidad</_displayName>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\Documents\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\DesignProfile\DesignModel.sbsx</_hfilename>
+							<_hsubsystem type="a">DesignModel</_hsubsystem>
+							<_hname type="a">HTMLForm</_hname>
+							<_hid type="a">GUID 6a60ba25-1739-4b6c-834b-c4c45faa7d27</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">7.18.2021::5:5:46</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hname type="a">Diagrama Cita</_hname>
+					<_hid type="a">GUID f556e3b1-b1a8-4fd7-aa50-c8f4ec1de8cd</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:5:46</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:5:46</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:5:46</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID dcbc8de8-25d3-4432-bb0e-5a2f384cfe67</value>
+			</AggregatesList>
+		</IClass>
+		<IAssociationEnd type="e">
+			<_id type="a">GUID dcbc8de8-25d3-4432-bb0e-5a2f384cfe67</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">itsClass_8</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:5:17</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:5:17</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hname type="a">class_8</_hname>
+					<_hid type="a">GUID 39da30d4-d7e9-437f-bd80-06fa9286648d</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hclass type="a">class_8</_hclass>
+					<_hname type="a">itsFormConsultarDisponibilidad</_hname>
+					<_hid type="a">GUID e969730d-9f34-4d51-9014-789f81bd61cf</_hid>
+				</IHandle>
+			</_inverse>
+			<_linkType type="a">Assoc</_linkType>
+			<_navigability type="a">Navigable</_navigability>
+		</IAssociationEnd>
+		<IClass type="e">
+			<_id type="a">GUID 1c62cea4-ca4a-4be7-87f2-58e6e6c64519</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">FormModificarCita</_name>
+			<_displayName type="a">FormModificarCita</_displayName>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\Documents\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\DesignProfile\DesignModel.sbsx</_hfilename>
+							<_hsubsystem type="a">DesignModel</_hsubsystem>
+							<_hname type="a">HTMLForm</_hname>
+							<_hid type="a">GUID 6a60ba25-1739-4b6c-834b-c4c45faa7d27</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">7.18.2021::5:5:46</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hname type="a">Diagrama Cita</_hname>
+					<_hid type="a">GUID f556e3b1-b1a8-4fd7-aa50-c8f4ec1de8cd</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:5:46</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:5:46</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:5:46</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 2eac0ce1-a7e7-465a-a6a2-8ca8114f1eaa</value>
+			</AggregatesList>
+		</IClass>
+		<IAssociationEnd type="e">
+			<_id type="a">GUID 2eac0ce1-a7e7-465a-a6a2-8ca8114f1eaa</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">itsClass_8</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:5:32</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:5:32</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hname type="a">class_8</_hname>
+					<_hid type="a">GUID 39da30d4-d7e9-437f-bd80-06fa9286648d</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hfilename type="a">.\Cita.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::Cita</_hsubsystem>
+					<_hclass type="a">class_8</_hclass>
+					<_hname type="a">itsFormModificarCita</_hname>
+					<_hid type="a">GUID c83faddc-cb17-4edc-aefc-075179bee292</_hid>
+				</IHandle>
+			</_inverse>
+			<_linkType type="a">Assoc</_linkType>
+			<_navigability type="a">Navigable</_navigability>
+		</IAssociationEnd>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>1252</CODE-PAGE>
+	<version>110.0.1</version>
+	<lang>C++</lang>
+	<BuildNo>202408271326</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<IComponent type="e">
+			<_id type="a">GUID 8f5a17f9-b437-49ce-8240-884a7165327e</_id>
+			<_myState type="a">139264</_myState>
+			<_name type="a">DefaultComponent</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:3:47</_modifiedTime>
+			<m_buildType type="a">Executable</m_buildType>
+			<m_configActive type="r">
+				<ICodeGenConfigInfoHandle type="e">
+					<_hm2Class type="a">ICodeGenConfigInfo</_hm2Class>
+					<_hid type="a">GUID ca60298c-477c-45fe-959b-2a8a7d48f743</_hid>
+				</ICodeGenConfigInfoHandle>
+			</m_configActive>
+			<HandlesInMe type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IProfile</_hm2Class>
+							<_hfilename type="a">$OMROOT\Settings\UMLPerspectives\UMLPerspectives.sbs</_hfilename>
+							<_hname type="a">UMLPerspectives</_hname>
+							<_hid type="a">GUID d24d9192-bc4f-48a2-a4e1-fdaebbdfa6b6</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IProfile</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\AnalysisProfile\AnalysisModel.sbsx</_hfilename>
+							<_hname type="a">AnalysisModel</_hname>
+							<_hid type="a">GUID f883ccaf-9b1e-452f-809a-40b7ddb88a81</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IProfile</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\BusinessModelingProfile\BusinessModeling.sbsx</_hfilename>
+							<_hname type="a">BusinessModeling</_hname>
+							<_hid type="a">GUID 018fd50e-cdfb-4d1c-8d00-c6e75ba697d6</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\MCUN.sbsx</_hfilename>
+							<_hname type="a">MCUN</_hname>
+							<_hid type="a">GUID 666055d2-9c6b-4064-b22a-80675f0a1fc5</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\MAN.sbsx</_hfilename>
+							<_hname type="a">MAN</_hname>
+							<_hid type="a">GUID 22ececbe-ff24-4b89-bc77-1d76e21ca59a</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\MCUS.sbsx</_hfilename>
+							<_hname type="a">MCUS</_hname>
+							<_hid type="a">GUID fc991c23-27c7-4346-b902-85f2ca6542b3</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\package_3.sbsx</_hfilename>
+							<_hsubsystem type="a">MCUS</_hsubsystem>
+							<_hname type="a">package_3</_hname>
+							<_hid type="a">GUID e6b0427a-20c4-4527-94aa-ab0e7128b733</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Agendamiento_de_Citas.sbsx</_hfilename>
+							<_hsubsystem type="a">MCUS</_hsubsystem>
+							<_hname type="a">Agendamiento_de_Citas</_hname>
+							<_hid type="a">GUID 2706c1d3-f050-4af5-b475-3d3739dc0ca4</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Gesti_n_de_Citas_M_dicas.sbsx</_hfilename>
+							<_hsubsystem type="a">MCUS</_hsubsystem>
+							<_hname type="a">Gesti_n_de_Citas_M_dicas</_hname>
+							<_hid type="a">GUID ea6da673-305b-49c0-ad7b-58acc875feda</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Gestion_de_Atencion_Medica.sbsx</_hfilename>
+							<_hsubsystem type="a">MCUS</_hsubsystem>
+							<_hname type="a">Gestion_de_Atencion_Medica</_hname>
+							<_hid type="a">GUID 0d80da3d-816c-4d87-9e0a-fe78e83ac19f</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Reutilizables.sbsx</_hfilename>
+							<_hname type="a">Reutilizables</_hname>
+							<_hid type="a">GUID 2149b641-c1dd-444f-aba8-96aba7fdfa1a</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Modelado_Analisis.sbsx</_hfilename>
+							<_hname type="a">Modelado_Analisis</_hname>
+							<_hid type="a">GUID e030a1d2-1072-4566-8821-021e8566c016</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Agenda.sbsx</_hfilename>
+							<_hsubsystem type="a">Modelado_Analisis</_hsubsystem>
+							<_hname type="a">Agenda</_hname>
+							<_hid type="a">GUID b76170e0-53d9-4254-ad11-184e19919d4f</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Citas.sbsx</_hfilename>
+							<_hsubsystem type="a">Modelado_Analisis</_hsubsystem>
+							<_hname type="a">Citas</_hname>
+							<_hid type="a">GUID 96e6d23d-eec2-4117-b37a-db398d26145b</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Pagos.sbsx</_hfilename>
+							<_hsubsystem type="a">Modelado_Analisis</_hsubsystem>
+							<_hname type="a">Pagos</_hname>
+							<_hid type="a">GUID 3ec91e3c-e717-4393-8089-4ce970aa75bb</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Pacientes.sbsx</_hfilename>
+							<_hsubsystem type="a">Modelado_Analisis</_hsubsystem>
+							<_hname type="a">Pacientes</_hname>
+							<_hid type="a">GUID a529e5c1-0b20-4436-8b07-68bea64a7ab2</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Seguridad.sbsx</_hfilename>
+							<_hsubsystem type="a">Modelado_Analisis</_hsubsystem>
+							<_hname type="a">Seguridad</_hname>
+							<_hid type="a">GUID 45c8ce52-5e5d-4974-9e4a-9e72fdf9f0c9</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\package_2.sbsx</_hfilename>
+							<_hsubsystem type="a">Modelado_Analisis</_hsubsystem>
+							<_hname type="a">package_2</_hname>
+							<_hid type="a">GUID 540ced40-5588-4432-8ce1-d9ecb845b705</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\MDiseno.sbsx</_hfilename>
+							<_hname type="a">MDiseno</_hname>
+							<_hid type="a">GUID ff6c8934-22cf-45ad-92b4-8b71dcecaa92</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</HandlesInMe>
+			<VariationPoints type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</VariationPoints>
+			<SelectedVariants type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</SelectedVariants>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<AggregatesList type="e">
+				<value>GUID b0d93389-8aac-4141-a4d3-12a8209bf143</value>
+				<value>GUID ca60298c-477c-45fe-959b-2a8a7d48f743</value>
+			</AggregatesList>
+		</IComponent>
+		<IFolder type="e">
+			<_id type="a">GUID b0d93389-8aac-4141-a4d3-12a8209bf143</_id>
+			<_myState type="a">73728</_myState>
+			<_name type="a">Files</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:3:47</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:3:47</_modifiedTime>
+			<Elements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Elements>
+			<Files type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Files>
+		</IFolder>
+		<ICodeGenConfigInfo type="e">
+			<_id type="a">GUID ca60298c-477c-45fe-959b-2a8a7d48f743</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">DefaultConfig</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:3:47</_modifiedTime>
+			<_scopeType type="a">Explicit</_scopeType>
+			<_instrumentation type="a">Animation</_instrumentation>
+			<_timeModel type="a">RealTime</_timeModel>
+			<m_generateActors type="a">1</m_generateActors>
+			<_statechartImplementation type="a">Flat</_statechartImplementation>
+			<_checksList type="a">0 ,</_checksList>
+			<_checksList_Default type="a">1</_checksList_Default>
+			<ScopeElements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</ScopeElements>
+			<InitialInstances type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</InitialInstances>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<AnimScopeElements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</AnimScopeElements>
+			<m_allInAnimScope type="a">1</m_allInAnimScope>
+			<m_generateUsecases type="a">0</m_generateUsecases>
+			<AggregatesList type="e">
+				<value>GUID df01f369-e8eb-481d-a0a2-dc5767668b9d</value>
+			</AggregatesList>
+		</ICodeGenConfigInfo>
+		<IFolder type="e">
+			<_id type="a">GUID df01f369-e8eb-481d-a0a2-dc5767668b9d</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">DefaultConfig</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:3:47</_modifiedTime>
+			<Elements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Elements>
+			<Files type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Files>
+		</IFolder>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

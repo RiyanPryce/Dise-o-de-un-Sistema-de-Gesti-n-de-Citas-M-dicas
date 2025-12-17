@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>1252</CODE-PAGE>
+	<version>110.0.1</version>
+	<lang>C++</lang>
+	<BuildNo>202408271326</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 519dbb25-cb20-4b1e-8fe0-7482a36d1570</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">Formularios__HTML_GUI_</_name>
+			<_displayName type="a">Formularios (HTML/GUI)</_displayName>
+			<_modifiedTimeWeak type="a">7.18.2021::5:6:11</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\package_5.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::package_5</_hsubsystem>
+					<_hname type="a">Diagrama CDP Cobro</_hname>
+					<_hid type="a">GUID f1cf8b95-1b55-45c8-86bd-8c59207b7f86</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:6:11</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:6:11</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:6:11</strongCGTime>
+			<_defaultComposite type="s">GUID e73a9095-7561-4d81-84b4-9a577e7c294c</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">12.31.1969::19:0:0</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID e73a9095-7561-4d81-84b4-9a577e7c294c</value>
+				<value>GUID 0937d1b2-92b8-44ae-9b13-636f5cd8c59b</value>
+				<value>GUID d2e6edcc-4769-46b2-9db4-c16fdb25fca1</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID e73a9095-7561-4d81-84b4-9a577e7c294c</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.31.1969::19:0:0</_modifiedTime>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+		</IClass>
+		<IClass type="e">
+			<_id type="a">GUID 0937d1b2-92b8-44ae-9b13-636f5cd8c59b</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">FormEmitirComprobantePago</_name>
+			<_displayName type="a">FormEmitirComprobantePago</_displayName>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\Documents\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\DesignProfile\DesignModel.sbsx</_hfilename>
+							<_hsubsystem type="a">DesignModel</_hsubsystem>
+							<_hname type="a">HTMLForm</_hname>
+							<_hid type="a">GUID 6a60ba25-1739-4b6c-834b-c4c45faa7d27</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">7.18.2021::5:6:2</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\package_5.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::package_5</_hsubsystem>
+					<_hname type="a">Diagrama CDP Cobro</_hname>
+					<_hid type="a">GUID f1cf8b95-1b55-45c8-86bd-8c59207b7f86</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:6:2</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:6:2</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:6:2</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 8fc927c1-a53d-4b52-a95d-59dc69ccd7bb</value>
+			</AggregatesList>
+		</IClass>
+		<IAssociationEnd type="e">
+			<_id type="a">GUID 8fc927c1-a53d-4b52-a95d-59dc69ccd7bb</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">itsL_gica_Cliente</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:5:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:5:0</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\package_5.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::package_5</_hsubsystem>
+					<_hname type="a">L_gica_Cliente</_hname>
+					<_hid type="a">GUID 868a3118-198b-45cd-a334-af5b530166ab</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hfilename type="a">.\package_5.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::package_5</_hsubsystem>
+					<_hclass type="a">L_gica_Cliente</_hclass>
+					<_hname type="a">itsFormEmitirComprobantePago</_hname>
+					<_hid type="a">GUID c40a630b-96b7-41e1-b746-bbe9dcd133cc</_hid>
+				</IHandle>
+			</_inverse>
+			<_linkType type="a">Assoc</_linkType>
+			<_navigability type="a">Navigable</_navigability>
+		</IAssociationEnd>
+		<IClass type="e">
+			<_id type="a">GUID d2e6edcc-4769-46b2-9db4-c16fdb25fca1</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">FormRegistrarPago</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\Documents\IBM Rapsody\ANALISI REQUERIMIENTOS\all profiles\profiles\DesignProfile\DesignModel.sbsx</_hfilename>
+							<_hsubsystem type="a">DesignModel</_hsubsystem>
+							<_hname type="a">HTMLForm</_hname>
+							<_hid type="a">GUID 6a60ba25-1739-4b6c-834b-c4c45faa7d27</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">7.18.2021::5:6:2</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\package_5.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::package_5</_hsubsystem>
+					<_hname type="a">Diagrama CDP Cobro</_hname>
+					<_hid type="a">GUID f1cf8b95-1b55-45c8-86bd-8c59207b7f86</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.18.2021::5:6:2</_modifiedTime>
+			<weakCGTime type="a">7.18.2021::5:6:2</weakCGTime>
+			<strongCGTime type="a">7.18.2021::5:6:2</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 3140cffb-7e97-4e37-8a18-8051b2c118fa</value>
+			</AggregatesList>
+		</IClass>
+		<IAssociationEnd type="e">
+			<_id type="a">GUID 3140cffb-7e97-4e37-8a18-8051b2c118fa</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">itsL_gica_Cliente</_name>
+			<_modifiedTimeWeak type="a">7.18.2021::5:4:52</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.18.2021::5:4:52</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\package_5.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::package_5</_hsubsystem>
+					<_hname type="a">L_gica_Cliente</_hname>
+					<_hid type="a">GUID 868a3118-198b-45cd-a334-af5b530166ab</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hfilename type="a">.\package_5.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View::package_5</_hsubsystem>
+					<_hclass type="a">L_gica_Cliente</_hclass>
+					<_hname type="a">itsFormRegistrarPago</_hname>
+					<_hid type="a">GUID 7a904fe3-654a-49c2-bcbb-7ea26099274d</_hid>
+				</IHandle>
+			</_inverse>
+			<_linkType type="a">Assoc</_linkType>
+			<_navigability type="a">Navigable</_navigability>
+		</IAssociationEnd>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

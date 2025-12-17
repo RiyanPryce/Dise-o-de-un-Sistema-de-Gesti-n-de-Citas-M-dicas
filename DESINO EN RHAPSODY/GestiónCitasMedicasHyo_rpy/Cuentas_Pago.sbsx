@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>1252</CODE-PAGE>
+	<version>110.0.1</version>
+	<lang>C++</lang>
+	<BuildNo>202408271326</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID b605369c-86d4-4cfd-992c-8bd56833395d</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">Cuentas_Pago</_name>
+			<_displayName type="a">Cuentas Pago</_displayName>
+			<_modifiedTimeWeak type="a">7.19.2021::5:35:6</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\View.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View</_hsubsystem>
+					<_hname type="a">Capa Vista</_hname>
+					<_hid type="a">GUID 0e2755fd-a9e3-48bc-b6c9-4f207abf02fe</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.19.2021::5:37:14</_modifiedTime>
+			<_lastID type="a">3</_lastID>
+			<weakCGTime type="a">7.19.2021::5:35:6</weakCGTime>
+			<strongCGTime type="a">7.19.2021::5:35:6</strongCGTime>
+			<_defaultComposite type="s">GUID 806e79b7-627d-40a5-956f-3f89bba3a9c4</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">12.31.1969::19:0:0</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 34bc1713-e6d3-4b82-9e5a-dd4cf01cf0bc</value>
+				<value>GUID 0efc815b-4b09-48da-85dd-e963e7b54008</value>
+				<value>GUID 1ec56bcd-41e7-42a6-8ec8-68b20fbb37da</value>
+				<value>GUID 806e79b7-627d-40a5-956f-3f89bba3a9c4</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IDependency type="e">
+			<_id type="a">GUID 34bc1713-e6d3-4b82-9e5a-dd4cf01cf0bc</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">Agenda_Medica</_name>
+			<_displayName type="a">Agenda Medica</_displayName>
+			<_modifiedTimeWeak type="a">7.19.2021::5:33:16</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.19.2021::5:33:16</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hfilename type="a">.\Agenda_Medica.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View</_hsubsystem>
+					<_hname type="a">Agenda_Medica</_hname>
+					<_hid type="a">GUID b0ecca39-f75d-4c04-b1b1-472b4b8ef677</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hid type="a">GUID b605369c-86d4-4cfd-992c-8bd56833395d</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IDependency type="e">
+			<_id type="a">GUID 0efc815b-4b09-48da-85dd-e963e7b54008</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">package_10</_name>
+			<_displayName type="a">Caja</_displayName>
+			<_modifiedTimeWeak type="a">7.19.2021::5:34:16</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.19.2021::5:34:16</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hfilename type="a">.\package_10.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View</_hsubsystem>
+					<_hname type="a">package_10</_hname>
+					<_hid type="a">GUID a59cd80c-a554-4dd4-93a6-715744ff6279</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hid type="a">GUID b605369c-86d4-4cfd-992c-8bd56833395d</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IDependency type="e">
+			<_id type="a">GUID 1ec56bcd-41e7-42a6-8ec8-68b20fbb37da</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">GUI_Comun</_name>
+			<_displayName type="a">GUI_Comun</_displayName>
+			<_modifiedTimeWeak type="a">7.19.2021::5:35:6</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.19.2021::5:35:6</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hfilename type="a">.\GUI_Comun.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View</_hsubsystem>
+					<_hname type="a">GUI_Comun</_hname>
+					<_hid type="a">GUID 9512c79c-d8f8-4594-a6e1-ab4c65353abe</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hid type="a">GUID b605369c-86d4-4cfd-992c-8bd56833395d</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IClass type="e">
+			<_id type="a">GUID 806e79b7-627d-40a5-956f-3f89bba3a9c4</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.31.1969::19:0:0</_modifiedTime>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+		</IClass>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

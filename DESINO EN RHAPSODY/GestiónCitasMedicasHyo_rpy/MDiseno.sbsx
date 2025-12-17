@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>1252</CODE-PAGE>
+	<version>110.0.1</version>
+	<lang>C++</lang>
+	<BuildNo>202408271326</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID ff6c8934-22cf-45ad-92b4-8b71dcecaa92</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">MDiseno</_name>
+			<_displayName type="a">{\rtf1\ansi\ansicpg1252\deff0\deflang3082{\fonttbl{\f0\fnil\fcharset0 MS Shell Dlg;}}%0D
+\viewkind4\uc1\pard\f0\fs16 Modelo Dise\'f1o\par%0D
+}%0D
+</_displayName>
+			<_modifiedTimeWeak type="a">7.19.2021::5:20:35</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hname type="a">Estructura del proyecto</_hname>
+					<_hid type="a">GUID 197a3bb1-ec9b-4fc0-af47-dedc8907c302</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.19.2021::5:25:45</_modifiedTime>
+			<_lastID type="a">2</_lastID>
+			<weakCGTime type="a">7.19.2021::5:20:35</weakCGTime>
+			<strongCGTime type="a">7.18.2021::9:23:7</strongCGTime>
+			<_defaultComposite type="s">GUID 20e3deca-170a-43d5-801a-b3c7333eedc5</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">7.19.2021::5:20:35</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 2a38ce2f-d8c1-4840-9ea2-8b0d56f2893f</value>
+				<value>GUID 5dcda63f-5fb0-4da9-b21f-439d14acd839</value>
+				<value>GUID 20e3deca-170a-43d5-801a-b3c7333eedc5</value>
+			</AggregatesList>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">Capas</fileName>
+			<_id type="a">GUID 2a38ce2f-d8c1-4840-9ea2-8b0d56f2893f</_id>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">Realizaciones</fileName>
+			<_id type="a">GUID 5dcda63f-5fb0-4da9-b21f-439d14acd839</_id>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID 20e3deca-170a-43d5-801a-b3c7333eedc5</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+		</IClass>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

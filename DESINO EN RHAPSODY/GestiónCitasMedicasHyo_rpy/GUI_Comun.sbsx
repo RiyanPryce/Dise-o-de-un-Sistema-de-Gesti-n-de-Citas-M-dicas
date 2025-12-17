@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>1252</CODE-PAGE>
+	<version>110.0.1</version>
+	<lang>C++</lang>
+	<BuildNo>202408271326</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 9512c79c-d8f8-4594-a6e1-ab4c65353abe</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">GUI_Comun</_name>
+			<_displayName type="a">GUI_Comun</_displayName>
+			<_modifiedTimeWeak type="a">7.19.2021::5:29:24</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\View.sbsx</_hfilename>
+					<_hsubsystem type="a">MDiseno::Capas::View</_hsubsystem>
+					<_hname type="a">Capa Vista</_hname>
+					<_hid type="a">GUID 0e2755fd-a9e3-48bc-b6c9-4f207abf02fe</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">7.19.2021::5:37:14</_modifiedTime>
+			<weakCGTime type="a">7.19.2021::5:29:24</weakCGTime>
+			<strongCGTime type="a">7.19.2021::5:29:19</strongCGTime>
+			<_defaultComposite type="s">GUID 72b73547-99cf-4dd2-b6ee-36c8d1c8432c</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">12.31.1969::19:0:0</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 72b73547-99cf-4dd2-b6ee-36c8d1c8432c</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID 72b73547-99cf-4dd2-b6ee-36c8d1c8432c</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.31.1969::19:0:0</_modifiedTime>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+		</IClass>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+
